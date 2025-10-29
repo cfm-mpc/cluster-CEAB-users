@@ -1,2 +1,2 @@
 # cluster-CEAB-users
-CEAB cluster user issues 
+Repository for CEAB cluster users' issues, suggestions, etc.
